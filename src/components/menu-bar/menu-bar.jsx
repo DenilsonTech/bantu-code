@@ -91,6 +91,7 @@ import ninetiesLogo from './nineties_logo.svg';
 import catLogo from './cat_logo.svg';
 import prehistoricLogo from './prehistoric-logo.svg';
 import oldtimeyLogo from './oldtimey-logo.svg';
+import bantuTechLogo from '../../../static/LOGO.png';
 
 import sharedMessages from '../../lib/shared-messages';
 
@@ -433,12 +434,12 @@ class MenuBar extends React.Component {
                         <div className={classNames(styles.menuBarItem)}>
                             <img
                                 id="logo_img"
-                                alt="Scratch"
+                                alt="BantuTech"
                                 className={classNames(styles.scratchLogo, {
                                     [styles.clickable]: typeof this.props.onClickLogo !== 'undefined'
                                 })}
                                 draggable={false}
-                                src={this.props.logo}
+                                src={bantuTechLogo}
                                 onClick={this.props.onClickLogo}
                             />
                         </div>
@@ -948,7 +949,7 @@ MenuBar.propTypes = {
 };
 
 MenuBar.defaultProps = {
-    logo: scratchLogo,
+    logo: bantuTechLogo,
     onShare: () => {}
 };
 
